@@ -1,0 +1,11 @@
+# participant data must never be committed
+data/*.npz
+data/*.csv
+data/*.xlsx
+*.nii
+*.nii.gz
+outputs/
+paper_figures/out/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,230 @@
+{
+ "tract-like (10 co-disconnected) | rho=0.02 | n=300": {
+  "regions": {
+   "rep": 0.2797893482425563,
+   "auc": 0.7495815677966102
+  },
+  "co-disconnection partition (k=8)": {
+   "rep": 0.43447954492138957,
+   "auc": 0.6718723516949152
+  },
+  "kNN hypergraph (k=40)": {
+   "rep": 0.4674447418298023,
+   "auc": 0.7170709745762711
+  },
+  "random partition (k=8)": {
+   "rep": 0.19960063214320234,
+   "auc": 0.4993802966101695
+  },
+  "top hyperedge contains truth": 0.6
+ },
+ "tract-like (10 co-disconnected) | rho=0.02 | n=1000": {
+  "regions": {
+   "rep": 0.5310422283998892,
+   "auc": 0.9271822033898307
+  },
+  "co-disconnection partition (k=8)": {
+   "rep": 0.7012838322716256,
+   "auc": 0.8083421610169491
+  },
+  "kNN hypergraph (k=40)": {
+   "rep": 0.7268621991931359,
+   "auc": 0.8936811440677968
+  },
+  "random partition (k=8)": {
+   "rep": 0.45028086598498146,
+   "auc": 0.5101191737288135
+  },
+  "top hyperedge contains truth": 0.8
+ },
+ "tract-like (10 co-disconnected) | rho=0.05 | n=300": {
+  "regions": {
+   "rep": 0.4535373690800458,
+   "auc": 0.8984004237288135
+  },
+  "co-disconnection partition (k=8)": {
+   "rep": 0.6153288455176372,
+   "auc": 0.7531408898305084
+  },
+  "kNN hypergraph (k=40)": {
+   "rep": 0.6644140571713028,
+   "auc": 0.8642849576271185
+  },
+  "random partition (k=8)": {
+   "rep": 0.40096541654141393,
+   "auc": 0.513469279661017
+  },
+  "top hyperedge contains truth": 0.7375
+ },
+ "tract-like (10 co-disconnected) | rho=0.05 | n=1000": {
+  "regions": {
+   "rep": 0.6915820069466736,
+   "auc": 0.9733103813559321
+  },
+  "co-disconnection partition (k=8)": {
+   "rep": 0.8320759738163496,
+   "auc": 0.8242849576271187
+  },
+  "kNN hypergraph (k=40)": {
+   "rep": 0.8466948346333835,
+   "auc": 0.9175741525423728
+  },
+  "random partition (k=8)": {
+   "rep": 0.6468015461803805,
+   "auc": 0.5234745762711863
+  },
+  "top hyperedge contains truth": 0.875
+ },
+ "single region | rho=0.02 | n=300": {
+  "regions": {
+   "rep": 0.15069555139581142,
+   "auc": 0.9234183673469388
+  },
+  "co-disconnection partition (k=8)": {
+   "rep": 0.26507730159037096,
+   "auc": 0.6256122448979593
+  },
+  "kNN hypergraph (k=40)": {
+   "rep": 0.2509380230686096,
+   "auc": 0.7631632653061224
+  },
+  "random partition (k=8)": {
+   "rep": 0.09209209950811872,
+   "auc": 0.4704081632653062
+  },
+  "top hyperedge contains truth": 0.3625
+ },
+ "single region | rho=0.02 | n=1000": {
+  "regions": {
+   "rep": 0.43537779483210653,
+   "auc": 0.9954081632653061
+  },
+  "co-disconnection partition (k=8)": {
+   "rep": 0.605234271170812,
+   "auc": 0.8287244897959184
+  },
+  "kNN hypergraph (k=40)": {
+   "rep": 0.6313561418977249,
+   "auc": 0.9482142857142858
+  },
+  "random partition (k=8)": {
+   "rep": 0.40509059974502326,
+   "auc": 0.5614540816326531
+  },
+  "top hyperedge contains truth": 0.675
+ },
+ "single region | rho=0.05 | n=300": {
+  "regions": {
+   "rep": 0.39118680097811814,
+   "auc": 0.9905102040816327
+  },
+  "co-disconnection partition (k=8)": {
+   "rep": 0.5491473564559554,
+   "auc": 0.8382397959183674
+  },
+  "kNN hypergraph (k=40)": {
+   "rep": 0.5478947199746982,
+   "auc": 0.9132142857142856
+  },
+  "random partition (k=8)": {
+   "rep": 0.3435914521789584,
+   "auc": 0.5329846938775511
+  },
+  "top hyperedge contains truth": 0.6625
+ },
+ "single region | rho=0.05 | n=1000": {
+  "regions": {
+   "rep": 0.6302066757285116,
+   "auc": 0.999642857142857
+  },
+  "co-disconnection partition (k=8)": {
+   "rep": 0.7744305112039898,
+   "auc": 0.8442091836734693
+  },
+  "kNN hypergraph (k=40)": {
+   "rep": 0.7887544828191311,
+   "auc": 0.9850510204081633
+  },
+  "random partition (k=8)": {
+   "rep": 0.5658541130999369,
+   "auc": 0.5880357142857143
+  },
+  "top hyperedge contains truth": 0.7125
+ },
+ "random 10 regions | rho=0.02 | n=300": {
+  "regions": {
+   "rep": 0.18306224753838182,
+   "auc": 0.5677966101694916
+  },
+  "co-disconnection partition (k=8)": {
+   "rep": 0.3098625719949119,
+   "auc": 0.5187632415254237
+  },
+  "kNN hypergraph (k=40)": {
+   "rep": 0.32483999767761035,
+   "auc": 0.516843220338983
+  },
+  "random partition (k=8)": {
+   "rep": 0.18360853833693466,
+   "auc": 0.5023172669491526
+  },
+  "top hyperedge contains truth": 0.725
+ },
+ "random 10 regions | rho=0.02 | n=1000": {
+  "regions": {
+   "rep": 0.43263714862010616,
+   "auc": 0.6286387711864407
+  },
+  "co-disconnection partition (k=8)": {
+   "rep": 0.6124139584428752,
+   "auc": 0.514957627118644
+  },
+  "kNN hypergraph (k=40)": {
+   "rep": 0.6445523792262007,
+   "auc": 0.5396716101694915
+  },
+  "random partition (k=8)": {
+   "rep": 0.3768493691464874,
+   "auc": 0.514261122881356
+  },
+  "top hyperedge contains truth": 0.7125
+ },
+ "random 10 regions | rho=0.05 | n=300": {
+  "regions": {
+   "rep": 0.362455842812321,
+   "auc": 0.6074258474576271
+  },
+  "co-disconnection partition (k=8)": {
+   "rep": 0.47210104979991596,
+   "auc": 0.5039804025423729
+  },
+  "kNN hypergraph (k=40)": {
+   "rep": 0.5248016830032894,
+   "auc": 0.5330561440677967
+  },
+  "random partition (k=8)": {
+   "rep": 0.3283061508910547,
+   "auc": 0.4974814618644068
+  },
+  "top hyperedge contains truth": 0.6625
+ },
+ "random 10 regions | rho=0.05 | n=1000": {
+  "regions": {
+   "rep": 0.582347937752386,
+   "auc": 0.6879078389830509
+  },
+  "co-disconnection partition (k=8)": {
+   "rep": 0.6803169698542165,
+   "auc": 0.5279025423728815
+  },
+  "kNN hypergraph (k=40)": {
+   "rep": 0.6920784255218024,
+   "auc": 0.5513082627118644
+  },
+  "random partition (k=8)": {
+   "rep": 0.5055483562572202,
+   "auc": 0.5137632415254237
+  },
+  "top hyperedge contains truth": 0.6875
+ }
+}
