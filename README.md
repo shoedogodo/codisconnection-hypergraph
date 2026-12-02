@@ -2,8 +2,8 @@
 
 Code for the paper
 
-> **A Replicable Hypergraph Map of White Matter Disconnection Links Hypertension to Cognition**
-> S. Yu\*, Y. Liang\*, R. Xue, X. Han, H. Lv, Y. Gao (\*equal contribution). *Under review.*
+> **Co-Disconnection Hypergraphs Give Replicable Maps of White Matter Lesion Effects on Cognition**
+> S. Yu\*, Y. Liang\*, R. Xue, X. Han, J. Sun, N. Wu, H. Lv, Y. Gao (\*equal contribution). *Under review.*
 
 White matter hyperintensities (WMH) disconnect many grey-matter regions at once, so region-level
 lesion maps are noisy and rarely replicate across cohorts. A **co-disconnection hypergraph** groups
